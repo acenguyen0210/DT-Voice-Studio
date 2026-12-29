@@ -1,0 +1,11 @@
+{
+  "productName": "DT Voice Studio",
+  "appId": "com.dt.voicestudio.desktop",
+  "description": "DT Voice Studio — Local AI Voice Studio with Vietnamese VieNeu-TTS & VoiceStudio engine suite.",
+  "copyright": "Copyright (c) 2026 DT Voice Studio contributors. Derived from VoiceStudio (AGPL-3.0) and VieNeu-TTS (Apache-2.0).",
+  "ports": {
+    "backend": 3900,
+    "web": 3901,
+    "electronDev": 3902
+  }
+}

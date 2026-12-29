@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "browserSessionMaxAgeSeconds": 86400,
+  "environments": {
+    "prod": {
+      "issuer": "http://127.0.0.1:0",
+      "accountApi": "http://127.0.0.1:0",
+      "syncApi": "http://127.0.0.1:0",
+      "dashboard": "http://127.0.0.1:0",
+      "clientId": ""
+    },
+    "dev": {
+      "issuer": "http://127.0.0.1:0",
+      "accountApi": "http://127.0.0.1:0",
+      "syncApi": "http://127.0.0.1:0",
+      "dashboard": "http://127.0.0.1:0",
+      "clientId": ""
+    },
+    "local": {
+      "issuer": "http://127.0.0.1:0",
+      "accountApi": "http://127.0.0.1:0",
+      "syncApi": "http://127.0.0.1:0",
+      "dashboard": "http://127.0.0.1:0",
+      "clientId": ""
+    }
+  }
+}
